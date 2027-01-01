@@ -3186,7 +3186,7 @@ function buildReport(c, name, mode) {
 
   addPara(['용신은 ' + EL_KO[c.yong] + '(' + EL_HANJA[c.yong] + '), 희신은 ' + EL_KO[c.hui] + '(' + EL_HANJA[c.hui] + ')입니다.',
     c.reason,
-    star('채워야 할 것은 ' + j(EL_KO[c.yong], '이', '가') + ' 아니라, ' + j(EL_KO[c.yong], '을', '를') + ' 어떻게 생활에 넣느냐입니다.')]);
+    star('채워야 할 것은 ' + EL_KO[c.yong] + '이고, 그 기운을 어떻게 생활에 넣느냐가 중요합니다.')]);
 
   const fam = FAMILY_LINE[c.labels.year.s];
   const soc = SOCIAL_LINE[c.labels.month.s];
