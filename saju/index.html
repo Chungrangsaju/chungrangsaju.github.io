@@ -515,6 +515,26 @@ input[type=text]:focus,select:focus{outline:2px solid var(--sky); outline-offset
 .dwscroll .dw .age{font-size:11px; color:var(--jade-d)}
 .dwscroll .dw .dwline{font-size:10.5px; line-height:1.45}
 
+
+/* ---------- 2027-01 보강: 읽을거리 블록 · 도구 소개 · 빈 광고 자리 ---------- */
+.adslot[hidden]{display:none}
+.rmlist{display:grid; gap:8px; grid-template-columns:repeat(auto-fit,minmax(210px,1fr))}
+.rmlist a{display:block; background:var(--paper); border:1px solid var(--line); border-radius:10px; padding:10px 12px; text-decoration:none; color:var(--ink)}
+.rmlist a:hover{border-color:var(--jade)}
+.rmlist a b{display:block; font-family:var(--serif); font-size:13.5px; color:var(--teal-d); line-height:1.45}
+.rmlist a span{display:block; font-size:12px; color:var(--ink-3); line-height:1.55; margin-top:2px}
+.about-tool{border-top:1px solid var(--line); margin-top:26px; padding:26px 0 30px}
+.about-tool h2{font-family:var(--serif); font-size:20px; margin:8px 0 10px}
+.about-tool p{font-size:14px; color:var(--ink-2); line-height:1.8}
+.about-tool h3{font-family:var(--serif); font-size:15.5px; margin:16px 0 6px; color:var(--ink)}
+.about-tool ul{margin:0; padding-left:18px}
+.about-tool li{font-size:13.2px; color:var(--ink-2); line-height:1.7; margin:3px 0}
+.abgrid{display:grid; gap:18px; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); margin-top:6px}
+.abnote{font-size:12.5px !important; color:var(--ink-3) !important; margin-top:10px}
+.ablinks{display:flex; flex-wrap:wrap; gap:6px 14px; font-size:13px}
+.ablinks a{color:var(--teal-d)}
+@media print{ .about-tool{display:none} }
+
 </style>
 </head>
 <body>
@@ -546,11 +566,63 @@ input[type=text]:focus,select:focus{outline:2px solid var(--sky); outline-offset
     <div class="wrap" style="padding:40px 0">
       <h1 style="font-family:var(--serif)">청랑(靑狼) — 동양 명리학의 깊이를 읽다</h1>
       <p>청랑은 브라우저 안에서 사주를 계산합니다. 자바스크립트를 켜면 사주 원국·일간·십성·오행·대운까지 바로 볼 수 있습니다.</p>
-      <p>자바스크립트 없이도 읽을 수 있는 글: <a href="/guide/2027-jeongmi.html">2027년 정미년 신년운세</a> · <a href="/guide/saju-iran.html">사주란 무엇인가</a> · <a href="/guide/sipcheon.html">십천간의 성질</a> · <a href="/guide/sipseong.html">십성 열 가지 관계</a> · <a href="/guide/daewoon.html">대운과 세운 읽는 법</a></p>
-      <p><a href="/">청랑 홈</a> · <a href="/about.html">청랑 소개</a> · <a href="/privacy.html">개인정보처리방침</a></p>
+      <p>자바스크립트 없이도 읽을 수 있는 글: <a href="/guide/2027-jeongmi.html">2027년 정미년 신년운세</a> · <a href="/guide/2027-jeolgi.html">2027년 절기 달력</a> · <a href="/guide/saju-iran.html">사주란 무엇인가</a> · <a href="/guide/yongeo.html">명리학 용어 사전</a> · <a href="/guide/ohaeng.html">오행 읽는 법</a> · <a href="/guide/sipcheon.html">십천간의 성질</a> · <a href="/guide/sipseong.html">십성 열 가지 관계</a> · <a href="/guide/daewoon.html">대운과 세운 읽는 법</a> · <a href="/guide/faq.html">자주 묻는 질문</a></p>
+      <p><a href="/">청랑 홈</a> · <a href="/about.html">청랑 소개</a> · <a href="/contact.html">문의</a> · <a href="/privacy.html">개인정보처리방침</a></p>
     </div>
   </noscript>
 </main>
+
+<section class="about-tool" id="about-tool">
+  <div class="wrap">
+    <div class="kicker">靑狼 · 안내</div>
+    <h2>청랑 사주 풀이는 이렇게 봅니다</h2>
+    <p>청랑은 태어난 연·월·일·시로 사주 원국을 세우고, 일간·십성·오행·지장간·십이운성·대운과 세운을 한자리에서 풀어 보여 주는 무료 명리학 도구입니다. 회원가입도 결제도 없으며, 입력한 생년월일시는 서버로 보내지 않고 보는 기기(브라우저) 안에서만 계산합니다.</p>
+    <div class="abgrid">
+      <div>
+        <h3>일곱 개의 문</h3>
+        <ul>
+          <li><b>사주 원국</b> — 여덟 글자와 오행의 분포, 신강·신약, 격국, 용신과 조후, 형충회합, 지장간과 십이운성.</li>
+          <li><b>일간 분석</b> — 갑목부터 계수까지 열 가지 일간의 성질과 재능, 관계.</li>
+          <li><b>십성 분석</b> — 비견에서 정인까지 열 가지 관계로 삶의 영역을 읽습니다.</li>
+          <li><b>오행 분석</b> — 목화토금수의 많고 적음과 상생·상극·제화.</li>
+          <li><b>대운·세운</b> — 십 년마다 바뀌는 큰 흐름과 해마다 들어오는 기운.</li>
+          <li><b>고전 도서관</b> — 적천수·궁통보감·연해자평·삼명통회·자평진전의 핵심 개념.</li>
+          <li><b>공부하기</b> — 입문에서 고전 연구까지 다섯 단계, 스물여덟 레슨.</li>
+        </ul>
+      </div>
+      <div>
+        <h3>계산 기준</h3>
+        <ul>
+          <li>연주는 입춘, 월주는 절입 시각 기준 (한국천문연구원 달력자료 기반)</li>
+          <li>밤 11시 이후 출생은 다음 날 일진(조자시)</li>
+          <li>1987·1988년 서머타임 1시간 자동 보정, 출생지역별 진태양시 보정</li>
+          <li>음양력 변환 1900~2050년, 시각을 모르면 시주를 비워 둠</li>
+          <li>오행 분포는 천간 1.0, 지장간 정기 1.2·중기 0.4·여기 0.2, 월령 0.6의 무게로 계산</li>
+        </ul>
+        <p class="abnote">풀이는 명리학의 틀에 따라 계산한 참고 자료이며, 사람의 삶을 단정하지 않습니다. 의료·투자·법률의 판단을 대신하지 않습니다.</p>
+      </div>
+    </div>
+    <h3>더 읽을거리</h3>
+    <div class="ablinks">
+      <a href="/guide/saju-iran.html">사주란 무엇인가</a>
+      <a href="/guide/yongeo.html">명리학 용어 사전</a>
+      <a href="/guide/ohaeng.html">오행 읽는 법</a>
+      <a href="/guide/sipcheon.html">십천간의 성질</a>
+      <a href="/guide/sipseong.html">십성 열 가지 관계</a>
+      <a href="/guide/jijanggan.html">지장간과 뿌리</a>
+      <a href="/guide/sibiunsung.html">십이운성</a>
+      <a href="/guide/hapchung.html">합·충·형·파·해</a>
+      <a href="/guide/gyeokguk.html">격국 읽는 법</a>
+      <a href="/guide/yongsin.html">용신·희신·조후</a>
+      <a href="/guide/daewoon.html">대운과 세운 읽는 법</a>
+      <a href="/guide/faq.html">자주 묻는 질문 20</a>
+      <a href="/guide/2027-jeongmi.html">2027 정미년 신년운세</a>
+      <a href="/guide/2027-jeolgi.html">2027년 절기 달력</a>
+      <a href="/guide/2027-ipchun-seollal.html">2027년 입춘과 설날</a>
+      <a href="/guide/">읽을거리 전체</a>
+    </div>
+  </div>
+</section>
 
 <footer class="foot">
   <div class="wrap">
@@ -562,7 +634,7 @@ input[type=text]:focus,select:focus{outline:2px solid var(--sky); outline-offset
       </div>
     </div>
     <p class="fnote">입력한 생년월일시는 이 기기(브라우저) 안에만 저장됩니다. 서버로 보내지 않습니다.</p>
-    <p class="fnote"><a href="/">홈</a> · <a href="/guide/2027-jeongmi.html">2027 신년운세</a> · <a href="/about.html">소개</a> · <a href="/privacy.html">개인정보처리방침</a></p>
+    <p class="fnote"><a href="/">홈</a> · <a href="/guide/">읽을거리</a> · <a href="/guide/2027-jeongmi.html">2027 신년운세</a> · <a href="/about.html">소개</a> · <a href="/contact.html">문의</a> · <a href="/terms.html">이용약관</a> · <a href="/privacy.html">개인정보처리방침</a> · <a href="/disclaimer.html">면책 고지</a></p>
     <p class="disclaimer">이 풀이는 명리학의 틀(절기·음양오행·십성·대운)에 따라 계산한 참고 자료입니다. 사람의 삶을 단정하지 않으며, 의료·투자·법률의 판단을 대신하지 않습니다. 결과는 자기 이해를 위한 것으로 받아들여 주세요.</p>
   </div>
 </footer>
@@ -4297,11 +4369,37 @@ function esc(s) {
 function emblem(cls) { return '<span class="emblem ' + (cls || '') + '" aria-hidden="true">' + EMBLEM + '</span>'; }
 function adSlot(key) {
   const id = AD_SLOTS[key];
-  const ins = id
-    ? '<ins class="adsbygoogle" style="display:block" data-ad-client="' + ADS_CLIENT + '" data-ad-slot="' + id + '" data-ad-format="auto" data-full-width-responsive="true"></ins>'
-    : '<span>광고 영역 · AD</span>';
-  return '<div class="adslot' + (id ? ' live' : '') + '" data-slot="' + key + '">' + ins + '</div>';
+  if (!id) return '<div class="adslot" data-slot="' + key + '" hidden></div>';
+  const ins = '<ins class="adsbygoogle" style="display:block" data-ad-client="' + ADS_CLIENT + '" data-ad-slot="' + id + '" data-ad-format="auto" data-full-width-responsive="true"></ins>';
+  return '<div class="adslot live" data-slot="' + key + '">' + ins + '</div>';
 }
+
+/* ---------- 더 읽을거리 (가이드 글로 잇는 안내 블록) ---------- */
+function readMore(title, links) {
+  return '<section class="card tight readmore no-print" style="margin-top:22px">'
+    + '<div class="kicker">讀書</div>'
+    + '<h3 style="font-size:16px;margin:6px 0 10px">' + title + '</h3>'
+    + '<div class="rmlist">'
+    + links.map(function (x) { return '<a href="' + x[0] + '"><b>' + x[1] + '</b><span>' + x[2] + '</span></a>'; }).join('')
+    + '</div></section>';
+}
+const GUIDE_LINKS = {
+  saju: ['/guide/saju-iran.html', '사주란 무엇인가', '네 기둥과 절기, 사주의 뼈대'],
+  yongeo: ['/guide/yongeo.html', '명리학 용어 사전', '사주를 읽는 말 71개를 한 줄씩'],
+  ohaeng: ['/guide/ohaeng.html', '오행 읽는 법', '상생·상극·제화와 계절의 힘'],
+  sipcheon: ['/guide/sipcheon.html', '십천간의 성질', '갑목에서 계수까지 열 가지 기운'],
+  sipseong: ['/guide/sipseong.html', '십성 열 가지 관계', '다섯 관계가 열 이름이 되는 방식'],
+  jijanggan: ['/guide/jijanggan.html', '지장간과 뿌리', '지지 속에 숨은 천간과 통근'],
+  sibiunsung: ['/guide/sibiunsung.html', '십이운성', '열두 단계로 보는 기운의 세기'],
+  hapchung: ['/guide/hapchung.html', '합·충·형·파·해', '지지 사이의 관계 읽기'],
+  gyeokguk: ['/guide/gyeokguk.html', '격국 읽는 법', '사주의 짜임새를 한 이름으로'],
+  yongsin: ['/guide/yongsin.html', '용신·희신·조후', '사주에 필요한 기운 찾기'],
+  daewoon: ['/guide/daewoon.html', '대운과 세운 읽는 법', '대운수 계산과 해마다의 기운'],
+  faq: ['/guide/faq.html', '자주 묻는 질문 20', '음력·입춘·띠·진태양시에 대한 답'],
+  jeongmi: ['/guide/2027-jeongmi.html', '2027 정미년 신년운세', '12띠별 관계와 절기 월별 흐름'],
+  jeolgi: ['/guide/2027-jeolgi.html', '2027년 절기 달력', '열두 절입 시각과 월건'],
+  ipchun: ['/guide/2027-ipchun-seollal.html', '2027년 입춘과 설날', '띠·나이·사주가 바뀌는 세 경계'],
+};
 function fmtDate(c) {
   return c.solar.y + '.' + pad(c.solar.m) + '.' + pad(c.solar.d);
 }
@@ -4383,6 +4481,7 @@ function viewHome() {
     <h3>천간과 지지가 만나 하나의 인생을 이루다</h3>
     <p class="lede" style="margin-bottom:0">사주는 미래를 정해 두지 않습니다. 태어난 계절이 남긴 체질과 기질, 그리고 지금 어느 계절을 지나고 있는지를 보여 줄 뿐입니다. 청랑은 그 계산을 하고, 그 위에 사람의 말을 얹습니다.</p>
   </section>
+  ${readMore('처음 오셨다면 — 명리학 입문 읽을거리', [GUIDE_LINKS.saju, GUIDE_LINKS.yongeo, GUIDE_LINKS.ohaeng, GUIDE_LINKS.sipseong, GUIDE_LINKS.gyeokguk, GUIDE_LINKS.faq])}
 </div>`;
 }
 
@@ -4664,6 +4763,7 @@ function reportHTML(c, name, mode) {
     </div>
     ${adSlot('mid')}
     ${mode === 'love' ? '' : '<p class="muted" style="margin-top:24px">※ 이 풀이는 참고 자료입니다. 사람의 삶을 단정하지 않습니다.</p>'}
+    ${readMore('이 풀이를 더 읽는 법', [GUIDE_LINKS.sipcheon, GUIDE_LINKS.sipseong, GUIDE_LINKS.jijanggan, GUIDE_LINKS.sibiunsung, GUIDE_LINKS.gyeokguk, GUIDE_LINKS.yongsin])}
     ${adSlot('end')}
   </article>
   <div class="acts no-print">
@@ -4713,6 +4813,7 @@ function viewStems() {
       ${STEM_COMPARE.rows.map(r => '<tr><td class="n"><b>' + r[0] + '</b></td><td>' + esc(r[1]) + '</td><td>' + esc(r[2]) + '</td></tr>').join('')}
     </table></div>
   </section>
+  ${readMore('일간을 더 깊이 읽으려면', [GUIDE_LINKS.sipcheon, GUIDE_LINKS.ohaeng, GUIDE_LINKS.sibiunsung, GUIDE_LINKS.yongsin])}
 </div>`;
 }
 
@@ -4741,6 +4842,7 @@ function viewSipsin() {
       <div class="it"><dt>건강</dt><dd>${esc(d.health)}</dd></div>
     </dl>
   </section>
+  ${readMore('십성을 더 깊이 읽으려면', [GUIDE_LINKS.sipseong, GUIDE_LINKS.jijanggan, GUIDE_LINKS.gyeokguk, GUIDE_LINKS.daewoon])}
 </div>`;
 }
 
@@ -4785,6 +4887,7 @@ function viewElements() {
       </section>
     </aside>
   </div>
+  ${readMore('오행을 더 깊이 읽으려면', [GUIDE_LINKS.ohaeng, GUIDE_LINKS.sipcheon, GUIDE_LINKS.yongsin, GUIDE_LINKS.hapchung])}
 </div>`;
 }
 
@@ -4866,6 +4969,7 @@ function viewDaewoon() {
     </table></div>
     <p class="hint">관계는 원국 지지와의 충(沖)·합(合)·겹침입니다. 충이 있어도 그 해가 나쁜 것이 아니라, 그 자리의 일이 움직인다는 뜻입니다.</p>
   </section>
+  ${readMore('대운·세운을 더 깊이 읽으려면', [GUIDE_LINKS.daewoon, GUIDE_LINKS.jeolgi, GUIDE_LINKS.ipchun, GUIDE_LINKS.hapchung])}
 </div>`;
 }
 
@@ -4921,6 +5025,7 @@ function viewClassics() {
       <p class="muted" style="font-size:13px;margin-bottom:0">주의 — ${esc(b.caution)}</p>
     </article>`).join('')}
   </div>
+  ${readMore('고전과 함께 읽으면 좋은 글', [GUIDE_LINKS.yongeo, GUIDE_LINKS.gyeokguk, GUIDE_LINKS.yongsin, GUIDE_LINKS.saju])}
 </div>`;
 }
 
@@ -4982,6 +5087,7 @@ function viewStudy() {
       ${STUDY_ORDER.map(r => '<tr><td class="n">' + r[0] + '</td><td>' + esc(r[1]) + '</td><td class="n">' + r[2] + '</td></tr>').join('')}
     </table></div>
   </section>
+  ${readMore('공부를 이어 갈 글', [GUIDE_LINKS.saju, GUIDE_LINKS.yongeo, GUIDE_LINKS.ohaeng, GUIDE_LINKS.sipseong, GUIDE_LINKS.daewoon, GUIDE_LINKS.gyeokguk])}
 </div>`;
 }
 

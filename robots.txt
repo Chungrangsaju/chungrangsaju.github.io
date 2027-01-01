@@ -1,9 +1,10 @@
-# 검색엔진과 AdSense 크롤러를 모두 허용합니다. (최종 확인 2026-12-20)
+# 검색엔진과 AdSense 크롤러를 모두 허용합니다. (최종 확인 2027-01-01)
 User-agent: *
 Allow: /
 Allow: /guide/
 Allow: /saju/
 Allow: /assets/
+Disallow: /404.html
 
 User-agent: Mediapartners-Google
 Allow: /
