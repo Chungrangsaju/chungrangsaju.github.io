@@ -1284,6 +1284,25 @@ function daewoonDetail(c) {
   });
 }
 
+/* ---------- 용신 통일 (2027-01-01) ----------
+   요약 카드(views.js)는 yongsinOf(engine3)를, 리포트 본문(text.js·love-deep.js)은
+   computeChart(engine.js)의 c.yong·c.hui를 썼다. 두 계산이 어긋날 때가 있어
+   (예: 한눈에 '용신 수·희신 목', 본문 '용신 목·희신 수') 한 사주 안에서 값이 달라 보였다.
+   computeChart 결과를 yongsinOf 기준으로 맞춰, 화면 전체가 같은 용신을 쓰도록 한다. */
+(function () {
+  const base = computeChart;
+  computeChart = function (input) {
+    const c = base(input);
+    if (c && c.ok) {
+      try {
+        const diag = strengthDiag(c), johu = johuOf(c), ys = yongsinOf(c, diag, johu);
+        c.yong = ys.yong; c.hui = ys.hui; c.gi = ys.gi;
+      } catch (e) { /* 계산에 실패하면 기존 값을 그대로 둔다 */ }
+    }
+    return c;
+  };
+})();
+
 /* ===== 청랑의 문장 — 오프닝 삽화와 일간 열 가지 ==========================
    문체 규칙: 한 문장 = 한 행, 30자 안팎, 합니다체.
    {{n}} 은 부르는 이름(없으면 '당신')으로 바뀝니다.                          */

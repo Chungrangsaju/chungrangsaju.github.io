@@ -77,3 +77,4 @@ details p{margin:10px 0 0;color:var(--ink-2);font-size:14.5px}
 .adslot:empty{display:none}
 .adslot[hidden]{display:none}
 img{max-width:100%;height:auto}
+main p, main li, main summary, main td, main th{overflow-wrap:anywhere}
